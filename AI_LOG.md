@@ -1,45 +1,29 @@
-# AI USAGE LOG
-## Girls Emergency & Safety Website
+# AI Usage Log – Girls Emergency & Safety
 
-### 1. Introduction
-AI tools were used as learning and development assistance while creating the Girls Emergency & Safety website.
+## 1. AI Tools Used
+ChatGPT was used as an AI assistance tool during the development of this project.
 
-### 2. AI Prompts Used
+## 2. Purpose of AI Assistance
+AI assistance was used for:
+- Planning the website structure and features.
+- Understanding HTML, CSS and JavaScript.
+- Generating and improving code.
+- Troubleshooting JavaScript and audio-path issues.
+- Preparing project documentation.
+- Understanding GitHub Pages deployment.
 
-**Prompt 1:**
-"Help me plan a girls' emergency and community safety website using HTML, CSS and JavaScript."
+## 3. Examples of Prompts
+1. Help me plan a Girls Emergency & Safety website.
+2. Help me create a simple and responsive website using HTML, CSS and JavaScript.
+3. Help me implement SOS, siren and location-sharing features.
+4. Help me troubleshoot the siren audio file path.
+5. Help me understand Fetch API and display JSON records.
 
-Usage: Used to plan the website structure and important features.
+## 4. Student Contribution
+I selected the project idea, decided the website features and design, worked with the code in VS Code, tested the website, collected or prepared the project data, and managed the GitHub repository and deployment.
 
-**Prompt 2:**
-"Help me create an emergency SOS section with emergency contact options."
+## 5. Verification
+AI-generated code and suggestions were reviewed and tested during development. Some features have limitations because this project is a frontend prototype.
 
-Usage: Used as a reference for developing the emergency assistance section.
-
-**Prompt 3:**
-"Explain how to use JavaScript Geolocation API to get and share a user's location."
-
-Usage: Used to understand location access and sharing.
-
-**Prompt 4:**
-"Help me create a community safety reporting form using JavaScript and LocalStorage."
-
-Usage: Used as a reference for implementing the experience reporting feature.
-
-**Prompt 5:**
-"Explain how to use Fetch API to load information from a JSON file."
-
-Usage: Used to understand how the website retrieves service information.
-
-### 3. AI Error or Unhelpful Suggestion
-During development, the siren audio did not initially work because the audio file path and filename needed to match the actual project folder structure.
-
-I checked the audio file location and corrected the path.
-
-### 4. Personal Contribution
-I personally tested and worked on the emergency SOS interface, siren controls, location-sharing feature and community experience reporting form.
-
-I also organised the website layout and adjusted its design to make it simple and user-friendly.
-
-### 5. Conclusion
-AI was used as a supporting tool during development. The code and features were reviewed and tested as part of the project work.
+## 6. Conclusion
+AI was used as a supporting tool. The project decisions, implementation, testing and final review were part of my own work.
