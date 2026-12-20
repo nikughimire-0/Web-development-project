@@ -1,0 +1,545 @@
+
+:root {
+  --primary: #245b60;
+  --primary-dark: #173f43;
+  --soft: #eaf2f0;
+  --background: #f7f9f8;
+  --surface: #ffffff;
+  --text: #243434;
+  --muted: #687978;
+  --border: #dce6e3;
+  --danger: #c93434;
+  --radius: 16px;
+  --shadow: 0 8px 28px rgba(25, 60, 55, 0.07);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--primary);
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible, a:focus-visible,
+input:focus-visible, select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #d29b39;
+  outline-offset: 3px;
+}
+
+.site-header {
+  min-height: 72px;
+  padding: 14px 7%;
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  color: var(--primary-dark);
+  font-size: 25px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #71948c;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: var(--primary);
+}
+
+.hero {
+  min-height: 420px;
+  padding: 75px 8%;
+  background: linear-gradient(120deg, #e8f1ef, #f5f8f6);
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.eyebrow {
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 5vw, 60px);
+  line-height: 1.12;
+  margin-bottom: 20px;
+  color: var(--primary-dark);
+}
+
+.hero-content > p:not(.eyebrow) {
+  max-width: 550px;
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+
+.primary-link, .primary-button {
+  display: inline-block;
+  background: var(--primary);
+  color: white;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.primary-link:hover, .primary-button:hover {
+  background: var(--primary-dark);
+}
+
+.hero-note {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+
+.hero-note h2 {
+  font-size: 23px;
+  margin: 12px 0;
+  color: var(--primary-dark);
+}
+
+.hero-note p {
+  color: var(--muted);
+}
+
+.shield {
+  display: inline-grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--soft);
+  color: var(--primary);
+  font-size: 27px;
+}
+
+.section {
+  padding: 75px 8%;
+}
+
+.section-heading {
+  margin-bottom: 30px;
+  max-width: 700px;
+}
+
+.section-heading h2, .community-heading h2 {
+  color: var(--primary-dark);
+  font-size: clamp(27px, 3vw, 36px);
+  margin-bottom: 8px;
+}
+
+.section-heading > p:last-child {
+  color: var(--muted);
+}
+
+.emergency-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.emergency-card, .report-form, .report-info {
+  background: var(--surface);
+  padding: 25px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.emergency-card h3 {
+  margin: 13px 0 8px;
+  color: var(--primary-dark);
+}
+
+.emergency-card > p {
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.card-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  background: var(--soft);
+  color: var(--primary);
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.sos-card {
+  border-top: 4px solid var(--danger);
+}
+
+.sos-button {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  color: white;
+  background: var(--danger);
+  border: 0;
+  border-radius: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.sos-button:hover {
+  background: #a92020;
+}
+
+.sos-actions {
+  display: grid;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.sos-actions a {
+  padding: 10px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  background: #f7eeee;
+  color: #8f2222;
+  font-weight: 700;
+}
+
+.primary-button, .secondary-button, .small-button {
+  border-radius: 8px;
+  padding: 10px 15px;
+  border: 0;
+  margin: 4px 4px 4px 0;
+}
+
+.secondary-button, .small-button {
+  background: var(--soft);
+  color: var(--primary-dark);
+  font-weight: 700;
+}
+
+.status, .small-note {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.nearby-section {
+  background: #edf3f1;
+}
+
+.directory-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.directory-tools input, .directory-tools select,
+.report-form input, .report-form select,
+.report-form textarea, .contact-form input {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: white;
+  color: var(--text);
+}
+
+.directory-tools input {
+  flex: 1 1 220px;
+}
+
+.directory-tools select {
+  flex: 0 1 190px;
+}
+
+.service-grid, .report-grid, .contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+}
+
+.service-card, .report-card, .contact-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.service-card h3, .report-card h3 {
+  color: var(--primary-dark);
+  margin-bottom: 8px;
+}
+
+.service-card p, .report-card p {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.service-card a, .contact-card a {
+  display: inline-block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.report-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.report-form {
+  display: grid;
+  gap: 10px;
+}
+
+.report-form label {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.report-form input, .report-form select,
+.report-form textarea {
+  width: 100%;
+}
+
+.report-form textarea {
+  resize: vertical;
+}
+
+.check-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 8px 0;
+}
+
+.check-label input {
+  width: auto;
+}
+
+.report-info h3 {
+  color: var(--primary-dark);
+  margin-bottom: 15px;
+}
+
+.report-info ul {
+  padding-left: 20px;
+  color: var(--muted);
+}
+
+.report-info li {
+  margin: 10px 0;
+}
+
+.notice {
+  background: #f5f2e9;
+  padding: 15px;
+  border-radius: 9px;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #665b3c;
+}
+
+.community-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 60px;
+}
+
+.report-summary {
+  padding: 10px 16px;
+  background: var(--soft);
+  color: var(--primary-dark);
+  border-radius: 30px;
+  font-weight: 700;
+}
+
+.report-card .unverified {
+  display: inline-block;
+  color: #765b23;
+  background: #f8f0dc;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 11px;
+  margin-top: 10px;
+}
+
+.contact-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.contact-form input {
+  flex: 1 1 180px;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.helpline-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+
+.helpline-grid a {
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: white;
+}
+
+.helpline-grid span {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+footer {
+  background: var(--primary-dark);
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+footer .logo {
+  color: white;
+}
+
+footer .logo span {
+  color: #a9c7be;
+}
+
+footer .small-note {
+  color: #d2e0dc;
+}
+
+@media (max-width: 850px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .emergency-grid, .service-grid, .report-grid,
+  .contact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .helpline-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .report-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .hero, .section {
+    padding: 45px 6%;
+  }
+
+  .emergency-grid, .service-grid, .report-grid,
+  .contact-grid, .helpline-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .community-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .directory-tools {
+    flex-direction: column;
+  }
+
+  .directory-tools input, .directory-tools select {
+    width: 100%;
+  }
+}

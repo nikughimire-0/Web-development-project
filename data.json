@@ -1,0 +1,15 @@
+
+{
+  "services": [
+    {
+      "id": 1,
+      "name": "Add verified police station name",
+      "category": "Police",
+      "area": "Kathmandu",
+      "address": "Add verified full address",
+      "phone": "",
+      "lat": null,
+      "lng": null
+    }
+  ]
+}

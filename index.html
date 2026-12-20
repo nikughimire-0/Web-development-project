@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A community safety and emergency support website for women in Kathmandu.">
+  <title>Girls Emergency & Safety</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <a href="#" class="logo">Safe<span>Her</span></a>
+  <nav aria-label="Main navigation">
+    <a href="#emergency">Emergency</a>
+    <a href="#nearby">Nearby Help</a>
+    <a href="#community">Community</a>
+    <a href="#contacts">Trusted Contacts</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">GIRLS EMERGENCY & COMMUNITY SAFETY</p>
+      <h1>Your safety matters.<br>Speak up. Stay aware.</h1>
+      <p>
+        A community-focused platform to access emergency support,
+        share your location and report places where people feel unsafe.
+      </p>
+      <a href="#emergency" class="primary-link">Get emergency help</a>
+    </div>
+    <div class="hero-note">
+      <span class="shield">✦</span>
+      <h2>Safer communities start with awareness.</h2>
+      <p>Recognise concerns, share experiences and help others make informed decisions.</p>
+    </div>
+  </section>
+
+  <section class="section" id="emergency">
+    <div class="section-heading">
+      <p class="eyebrow">NEED HELP?</p>
+      <h2>Emergency assistance</h2>
+      <p>Choose an action below. Calls are initiated by your device.</p>
+    </div>
+
+    <div class="emergency-grid">
+      <article class="emergency-card sos-card">
+        <span class="card-icon">!</span>
+        <h3>Emergency SOS</h3>
+        <p>Quickly access emergency calling and your current location.</p>
+        <button id="sos-button" class="sos-button">SOS — GET HELP</button>
+        <div id="sos-actions" class="sos-actions hidden">
+          <a href="tel:100">Call Nepal Police — 100</a>
+          <a href="tel:102">Call Ambulance — 102</a>
+          <a href="tel:1145">Women Helpline — 1145</a>
+          <button id="sos-location" class="small-button">Get my location</button>
+        </div>
+        <p class="small-note">SOS does not automatically alert emergency services.</p>
+      </article>
+
+      <article class="emergency-card">
+        <span class="card-icon">◖</span>
+        <h3>Emergency siren</h3>
+        <p>Play a loud siren sound to draw attention nearby.</p>
+        <button id="start-siren" class="primary-button">▶ Start siren</button>
+        <button id="stop-siren" class="secondary-button">■ Stop siren</button>
+        <p id="siren-status" class="status" aria-live="polite">Siren is off.</p>
+        <audio id="siren-audio" src="audio/police-siren.mp3" preload="none" loop></audio>
+      </article>
+
+      <article class="emergency-card">
+        <span class="card-icon">⌖</span>
+        <h3>Share my location</h3>
+        <p>Get your current location and share a map link with someone you trust.</p>
+        <button id="get-location" class="primary-button">Get my location</button>
+        <p id="location-status" class="status" aria-live="polite">Location has not been accessed.</p>
+        <div id="location-actions" class="hidden">
+          <a id="map-link" target="_blank" rel="noopener">View on map</a>
+          <button id="copy-location" class="secondary-button">Copy location link</button>
+          <button id="share-location" class="secondary-button">Share location</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section nearby-section" id="nearby">
+    <div class="section-heading">
+      <p class="eyebrow">FIND SUPPORT</p>
+      <h2>Nearby police and support services</h2>
+      <p>Allow location access to calculate approximate distances to listed services.</p>
+    </div>
+
+    <button id="find-nearby" class="primary-button">Find services near me</button>
+    <p id="nearby-status" class="status" aria-live="polite"></p>
+
+    <div class="directory-tools">
+      <input id="service-search" type="search" placeholder="Search services or areas" aria-label="Search services">
+      <select id="service-category" aria-label="Filter by service category">
+        <option value="all">All services</option>
+        <option value="Police">Police</option>
+        <option value="Hospital">Hospital</option>
+        <option value="Support">Support</option>
+      </select>
+      <select id="service-sort" aria-label="Sort services">
+        <option value="name">Sort by name</option>
+        <option value="nearest">Nearest first</option>
+        <option value="farthest">Farthest first</option>
+      </select>
+    </div>
+
+    <p id="service-summary" class="status" aria-live="polite"></p>
+    <div id="service-list" class="service-grid">
+      <p>Loading service information...</p>
+    </div>
+  </section>
+
+  <section class="section report-section" id="community">
+    <div class="section-heading">
+      <p class="eyebrow">YOUR EXPERIENCE MATTERS</p>
+      <h2>Report an unsafe place</h2>
+      <p>
+        Share a safety concern so others can become more aware.
+        Do not include private information about yourself or other people.
+      </p>
+    </div>
+
+    <div class="report-layout">
+      <form id="report-form" class="report-form">
+        <label for="area">Area or location *</label>
+        <input id="area" name="area" type="text" placeholder="Example: New Baneshwor" required minlength="2">
+
+        <label for="category">Type of concern *</label>
+        <select id="category" name="category" required>
+          <option value="">Choose a category</option>
+          <option value="Poor lighting">Poor street lighting</option>
+          <option value="Isolated area">Isolated or deserted area</option>
+          <option value="Harassment">Harassment or uncomfortable behaviour</option>
+          <option value="Unsafe transport">Unsafe transport experience</option>
+          <option value="Other">Other safety concern</option>
+        </select>
+
+        <label for="report-date">Date of experience *</label>
+        <input id="report-date" name="date" type="date" required>
+
+        <label for="report-time">Approximate time</label>
+        <input id="report-time" name="time" type="time">
+
+        <label for="description">Describe your experience *</label>
+        <textarea id="description" name="description" rows="5"
+          placeholder="Describe what happened or what made the place feel unsafe. Avoid names and private details."
+          required minlength="10" maxlength="600"></textarea>
+
+        <label class="check-label">
+          <input id="anonymous" type="checkbox" checked>
+          Submit without displaying my name
+        </label>
+
+        <button class="primary-button" type="submit">Submit safety report</button>
+        <p id="form-message" class="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="report-info">
+        <h3>Why report a concern?</h3>
+        <ul>
+          <li>Help others become aware of reported concerns.</li>
+          <li>Identify areas that may need better lighting or attention.</li>
+          <li>Encourage community discussion and prevention.</li>
+          <li>Help people make more informed travel decisions.</li>
+        </ul>
+        <p class="notice">
+          Reports are unverified experiences, not confirmed crime records.
+          In this prototype, reports are saved only in the browser where they
+          were submitted. They are not sent to police.
+        </p>
+      </aside>
+    </div>
+
+    <div class="community-heading">
+      <div>
+        <p class="eyebrow">COMMUNITY AWARENESS</p>
+        <h2>Reported experiences</h2>
+      </div>
+      <div id="report-summary" class="report-summary">0 reports</div>
+    </div>
+
+    <div class="directory-tools">
+      <input id="report-search" type="search" placeholder="Search reported areas" aria-label="Search reports">
+      <select id="report-filter" aria-label="Filter reports by category">
+        <option value="all">All concerns</option>
+        <option value="Poor lighting">Poor lighting</option>
+        <option value="Isolated area">Isolated area</option>
+        <option value="Harassment">Harassment</option>
+        <option value="Unsafe transport">Unsafe transport</option>
+        <option value="Other">Other</option>
+      </select>
+    </div>
+
+    <div id="report-list" class="report-grid">
+      <p>No reports have been submitted yet.</p>
+    </div>
+  </section>
+
+  <section class="section contacts-section" id="contacts">
+    <div class="section-heading">
+      <p class="eyebrow">PEOPLE YOU TRUST</p>
+      <h2>Trusted contacts</h2>
+      <p>Save trusted people so you can quickly contact them when needed.</p>
+    </div>
+
+    <form id="contact-form" class="contact-form">
+      <input id="contact-name" type="text" placeholder="Contact name" required aria-label="Contact name">
+      <input id="contact-phone" type="tel" placeholder="Phone number" required aria-label="Phone number">
+      <button class="primary-button" type="submit">Save contact</button>
+    </form>
+    <p id="contact-message" class="status" aria-live="polite"></p>
+    <div id="contact-list" class="contact-grid"></div>
+  </section>
+
+  <section class="section resources-section">
+    <div class="section-heading">
+      <p class="eyebrow">IMPORTANT NUMBERS</p>
+      <h2>Emergency helplines</h2>
+    </div>
+    <div class="helpline-grid">
+      <a href="tel:100"><strong>Nepal Police</strong><span>100</span></a>
+      <a href="tel:102"><strong>Ambulance</strong><span>102</span></a>
+      <a href="tel:103"><strong>Traffic Police</strong><span>103</span></a>
+      <a href="tel:1145"><strong>Women Helpline</strong><span>1145</span></a>
+      <a href="tel:101"><strong>Fire Brigade</strong><span>101</span></a>
+    </div>
+    <p class="small-note">Verify helpline availability before relying on this directory.</p>
+  </section>
+</main>
+
+<footer>
+  <p class="logo">Safe<span>Her</span></p>
+  <p>Building awareness. Supporting safer communities.</p>
+  <p class="small-note">A student prototype. Not an official emergency response service.</p>
+  <p>© 2026 Girls Emergency & Safety</p>
+</footer>
+
+</body>
+</html>
