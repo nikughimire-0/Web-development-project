@@ -85,4 +85,5 @@ girls-emergency-safety/
 
 The deployed version can also be accessed through the GitHub Pages link:
 
-**Live Website:** [Paste your GitHub
+Live website:  https://nikughimire-0.github.io/Web-development-project/
+GitHub Repository: https://github.com/nikughimire-0/Web-development-project
