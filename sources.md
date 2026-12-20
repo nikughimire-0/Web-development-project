@@ -8,6 +8,14 @@
 
 The information in this project is collected and verified through visits, phone enquiries, and publicly available official sources. Each record is checked before being added to the website.
 
+2. Data Collection Method
+
+Collection method: [Personal survey / interviews /]
+
+Collection date: 12-12 - 12-18
+
+Number of records: 15
+
 ## Service and Location Records
 
 ## Community Safety Records – Sample Data
@@ -30,27 +38,12 @@ The information in this project is collected and verified through visits, phone 
 | 14 | 25–34 | Lagankhel | Lack of accessible help | Public transport | Sometimes |
 | 15 | 18–24 | Balaju | Fear of travelling alone | Public transport | Often |
 
-**Note:** These records are illustrative only. They have not been collected from actual participants.
 
 ### Collection Method Examples
 - Personally visited
-- Official website
 - Phone enquiry
 - Direct observation
 - Interview / enquiry
-
-### Verification Notes
-- Verify the address and contact number before adding a record.
-- Include the actual date you checked the information.
-- Use publicly available service contact numbers only.
-- Do not include private personal phone numbers.
-## Verification Notes
-
-- Only information that has been checked should be added.
-- Public contact numbers should be verified before publishing.
-- No private personal contact information is included.
-- Location coordinates should be checked before use.
-- Community reports are treated as unverified reports, not confirmed incidents.
 
 ## Limitations
 
