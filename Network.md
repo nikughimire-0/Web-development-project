@@ -50,7 +50,6 @@ This information is stored locally and is not automatically shared with other vi
 
 ## 8. Limitations
 - The website is a frontend prototype.
-- Community reports are not verified automatically.
 - LocalStorage data is limited to the visitor's browser.
 - The prototype does not automatically notify police or emergency responders.
 
