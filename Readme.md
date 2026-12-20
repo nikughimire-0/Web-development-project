@@ -1,55 +1,88 @@
 # Girls Emergency & Safety
 
-## Project Overview
-Girls Emergency & Safety is a community-focused website designed to support women's safety and emergency awareness in Kathmandu, Nepal.
+A community-driven safety website designed to raise awareness about girls' and women's safety concerns and encourage safer public spaces in Kathmandu, Nepal.
 
-The website provides quick access to emergency contacts, location sharing, nearby support services and community safety reporting.
+## 1. Introduction
 
-## Objectives
-- Provide quick access to emergency helplines.
-- Allow users to play an emergency siren.
-- Help users share their current location.
-- Display nearby police and support services.
-- Allow users to report places where they feel unsafe.
-- Promote community awareness and safer environments.
+Girls Emergency & Safety is a web-based prototype developed to promote awareness of safety issues faced by girls and women in public spaces. The project provides useful emergency-related features, allows users to share their location, and collects anonymous community safety experiences.
 
-## Technologies Used
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- JSON
-- Fetch API
-- LocalStorage
-- Git and GitHub
-- GitHub Pages
+The main purpose is to encourage safer communities through awareness, information sharing, and accessible safety resources.
 
-## Main Features
-1. Emergency SOS options.
-2. Emergency siren.
-3. Location sharing.
-4. Nearby police and support service directory.
-5. Community safety experience reporting.
-6. Trusted emergency contacts.
-7. Responsive design.
+## 2. Problem Statement
 
-## Project Structure
-- index.html – Website structure.
-- style.css – Website styling.
-- script.js – Interactive functionality.
-- data.json – Local service information.
-- sources.md – Data collection sources.
-- NETWORK.md – Network report.
-- AI_LOG.md – AI usage documentation.
-- audio/ – Emergency siren audio.
+Girls and women may experience different safety concerns while travelling, walking, studying, or accessing public spaces. Lack of awareness, limited access to safety information, and insufficient reporting opportunities can make these concerns difficult to communicate.
 
-## Important Limitations
-This is a student prototype. Community reports and trusted contacts are stored locally in the user's browser. Reports are not automatically shared with other users or emergency authorities. The website does not provide automatic emergency dispatch.
+This project aims to provide a simple digital platform where users can access safety-related features and contribute anonymous experiences to promote awareness.
 
-## How to Run
-1. Download or clone the project repository.
+## 3. Project Objectives
+
+- Promote awareness of girls' and women's safety.
+- Provide accessible emergency-related features.
+- Allow users to share their current location.
+- Encourage reporting of safety concerns.
+- Identify common community safety concerns.
+- Promote safer and more inclusive public spaces.
+
+## 4. Sustainable Development Goals (SDGs)
+
+### SDG 5 – Gender Equality
+Supports gender equality by raising awareness of safety concerns affecting girls and women.
+
+### SDG 11 – Sustainable Cities and Communities
+Encourages safer, more inclusive public spaces and communities.
+
+### SDG 3 – Good Health and Well-being
+Promotes personal safety and well-being through accessible safety information and emergency-related resources.
+
+## 5. Technologies Used
+
+- HTML5 – Website structure.
+- CSS3 – Styling and responsive design.
+- JavaScript ES6+ – Website functionality and interaction.
+- JSON – Storing community safety records.
+- Fetch API – Retrieving and displaying JSON data.
+- LocalStorage – Storing information locally in the browser.
+- GitHub – Version control and project hosting.
+- GitHub Pages – Website deployment.
+
+## 6. Main Features
+
+- **Emergency SOS:** Provides an accessible emergency action interface.
+- **Siren:** Allows users to activate an audible siren.
+- **Location Sharing:** Uses browser geolocation to obtain the user's current location.
+- **Emergency Information:** Provides access to relevant emergency service information.
+- **Trusted Contacts:** Allows users to manage trusted contact information.
+- **Community Safety Reporting:** Allows users to submit safety-related experiences.
+- **Safety Records:** Displays community safety information retrieved from a JSON file.
+- **Search and Filtering:** Helps users explore safety records.
+- **Local Storage:** Saves selected information locally in the browser.
+
+## 7. Project Structure
+
+```text
+girls-emergency-safety/
+│
+├── index.html
+├── style.css
+├── script.js
+├── data.json
+├── README.md
+├── sources.md
+├── NETWORK.md
+├── AI_LOG.md
+├── lighthouse.png
+│
+└── police-siren.mp3
+```
+
+## 8. How to Run the Project
+
+1. Clone or download the GitHub repository.
 2. Open the project folder in Visual Studio Code.
-3. Run the website using Live Server.
-4. Allow location permission when testing location features.
+3. Run the website using Live Server or another local web server.
+4. Open the website in a browser.
+5. Allow location permission when testing the location-sharing feature.
 
-## Project Purpose
-The main purpose is to promote safety awareness, encourage community participation and make emergency information easier to access.
+The deployed version can also be accessed through the GitHub Pages link:
+
+**Live Website:** [Paste your GitHub
